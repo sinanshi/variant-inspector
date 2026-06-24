@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vinspect"
+version = "0.1.0"
+description = "Variant and burden inspection toolkit for jointly-genotyped VCFs and REGENIE burden inputs."
+readme = "README.md"
+license = { text = "GPL-3.0-only" }
+requires-python = ">=3.10"
+authors = [
+  { name = "OpenAI Codex" },
+]
+dependencies = [
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+  "pandas>=2.2",
+]
+
+[project.optional-dependencies]
+dev = [
+  "mypy>=1.10",
+  "nbclient>=0.11",
+  "nbformat>=5.10",
+  "pytest>=8.2",
+  "ruff>=0.5",
+]
+examples = [
+  "matplotlib>=3.8",
+  "msprime>=1.4",
+  "nbformat>=5.10",
+  "tskit>=1.0",
+]
+plot = []
+
+[project.scripts]
+vinspect = "vinspect.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.mypy]
+python_version = "3.14"
+warn_unused_configs = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+strict_optional = true
+check_untyped_defs = true
+packages = ["vinspect"]
+
+[[tool.mypy.overrides]]
+module = ["msprime", "numpy", "numpy.*", "pandas"]
+ignore_missing_imports = true

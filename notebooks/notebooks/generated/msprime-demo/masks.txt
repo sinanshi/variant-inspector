@@ -1,0 +1,2 @@
+M1 pLoF,missense(>=1/5)
+M2 pLoF

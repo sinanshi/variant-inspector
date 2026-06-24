@@ -1,0 +1,7 @@
+#FID IID cohort sex case_control family_id smoke
+f1 s1 A M control fam1 0
+f1 s2 A F case fam1 1
+f2 s3 A F control fam2 0
+f3 s4 B M case fam3 1
+f4 s5 B F control fam4 0
+f4 s6 B F case fam4 1

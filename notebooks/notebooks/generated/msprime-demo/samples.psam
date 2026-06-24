@@ -1,0 +1,9 @@
+#FID IID cohort sex case_control family_id smoke age
+fam1 s1 A F case fam1 0 42
+fam1 s2 A M control fam1 1 38
+fam2 s3 A F control fam2 0 55
+fam2 s4 A M case fam2 1 51
+fam3 s5 B F control fam3 1 36
+fam3 s6 B M case fam3 0 48
+fam4 s7 B F control fam4 0 60
+fam4 s8 B M case fam4 1 44
